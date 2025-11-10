@@ -1,0 +1,40 @@
+C:\Users\rajesh.v\Downloads\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.Common\bin\Debug\net8.0\Relevantz.EEPZ.Common.deps.json
+C:\Users\rajesh.v\Downloads\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.Common\bin\Debug\net8.0\Relevantz.EEPZ.Common.dll
+C:\Users\rajesh.v\Downloads\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.Common\bin\Debug\net8.0\Relevantz.EEPZ.Common.pdb
+C:\Users\rajesh.v\Downloads\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.Common\obj\Debug\net8.0\Relevantz.EEPZ.Common.csproj.AssemblyReference.cache
+C:\Users\rajesh.v\Downloads\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.Common\obj\Debug\net8.0\Relevantz.EEPZ.Common.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rajesh.v\Downloads\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.Common\obj\Debug\net8.0\Relevantz.EEPZ.Common.AssemblyInfoInputs.cache
+C:\Users\rajesh.v\Downloads\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.Common\obj\Debug\net8.0\Relevantz.EEPZ.Common.AssemblyInfo.cs
+C:\Users\rajesh.v\Downloads\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.Common\obj\Debug\net8.0\Relevantz.EEPZ.Common.csproj.CoreCompileInputs.cache
+C:\Users\rajesh.v\Downloads\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.Common\obj\Debug\net8.0\Relevantz.EEPZ.Common.dll
+C:\Users\rajesh.v\Downloads\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.Common\obj\Debug\net8.0\refint\Relevantz.EEPZ.Common.dll
+C:\Users\rajesh.v\Downloads\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.Common\obj\Debug\net8.0\Relevantz.EEPZ.Common.pdb
+C:\Users\rajesh.v\Downloads\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.Common\obj\Debug\net8.0\ref\Relevantz.EEPZ.Common.dll
+D:\EEPZ - Backend\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.Common\bin\Debug\net8.0\Relevantz.EEPZ.Common.deps.json
+D:\EEPZ - Backend\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.Common\bin\Debug\net8.0\Relevantz.EEPZ.Common.dll
+D:\EEPZ - Backend\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.Common\bin\Debug\net8.0\Relevantz.EEPZ.Common.pdb
+D:\EEPZ - Backend\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.Common\obj\Debug\net8.0\Relevantz.EEPZ.Common.csproj.AssemblyReference.cache
+D:\EEPZ - Backend\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.Common\obj\Debug\net8.0\Relevantz.EEPZ.Common.GeneratedMSBuildEditorConfig.editorconfig
+D:\EEPZ - Backend\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.Common\obj\Debug\net8.0\Relevantz.EEPZ.Common.AssemblyInfoInputs.cache
+D:\EEPZ - Backend\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.Common\obj\Debug\net8.0\Relevantz.EEPZ.Common.AssemblyInfo.cs
+D:\EEPZ - Backend\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.Common\obj\Debug\net8.0\Relevantz.EEPZ.Common.csproj.CoreCompileInputs.cache
+D:\EEPZ - Backend\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.Common\obj\Debug\net8.0\Relevantz.EEPZ.Common.dll
+D:\EEPZ - Backend\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.Common\obj\Debug\net8.0\refint\Relevantz.EEPZ.Common.dll
+D:\EEPZ - Backend\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.Common\obj\Debug\net8.0\Relevantz.EEPZ.Common.pdb
+D:\EEPZ - Backend\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.Common\obj\Debug\net8.0\ref\Relevantz.EEPZ.Common.dll
+D:\EEPZ - Backend\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.Common\bin\Debug\net8.0\Relevantz.EEPZ.Common.runtimeconfig.json
+D:\EEPZ - Backend\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.Common\obj\Debug\net8.0\Relevantz.EEPZ.Common.genruntimeconfig.cache
+C:\Users\name\Downloads\Proj\Relevantz.EEPZ.PerformanceManagementApi 1\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.Common\bin\Debug\net8.0\Relevantz.EEPZ.Common.deps.json
+C:\Users\name\Downloads\Proj\Relevantz.EEPZ.PerformanceManagementApi 1\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.Common\bin\Debug\net8.0\Relevantz.EEPZ.Common.runtimeconfig.json
+C:\Users\name\Downloads\Proj\Relevantz.EEPZ.PerformanceManagementApi 1\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.Common\bin\Debug\net8.0\Relevantz.EEPZ.Common.dll
+C:\Users\name\Downloads\Proj\Relevantz.EEPZ.PerformanceManagementApi 1\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.Common\bin\Debug\net8.0\Relevantz.EEPZ.Common.pdb
+C:\Users\name\Downloads\Proj\Relevantz.EEPZ.PerformanceManagementApi 1\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.Common\obj\Debug\net8.0\Relevantz.EEPZ.Common.csproj.AssemblyReference.cache
+C:\Users\name\Downloads\Proj\Relevantz.EEPZ.PerformanceManagementApi 1\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.Common\obj\Debug\net8.0\Relevantz.EEPZ.Common.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\name\Downloads\Proj\Relevantz.EEPZ.PerformanceManagementApi 1\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.Common\obj\Debug\net8.0\Relevantz.EEPZ.Common.AssemblyInfoInputs.cache
+C:\Users\name\Downloads\Proj\Relevantz.EEPZ.PerformanceManagementApi 1\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.Common\obj\Debug\net8.0\Relevantz.EEPZ.Common.AssemblyInfo.cs
+C:\Users\name\Downloads\Proj\Relevantz.EEPZ.PerformanceManagementApi 1\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.Common\obj\Debug\net8.0\Relevantz.EEPZ.Common.csproj.CoreCompileInputs.cache
+C:\Users\name\Downloads\Proj\Relevantz.EEPZ.PerformanceManagementApi 1\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.Common\obj\Debug\net8.0\Relevantz.EEPZ.Common.dll
+C:\Users\name\Downloads\Proj\Relevantz.EEPZ.PerformanceManagementApi 1\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.Common\obj\Debug\net8.0\refint\Relevantz.EEPZ.Common.dll
+C:\Users\name\Downloads\Proj\Relevantz.EEPZ.PerformanceManagementApi 1\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.Common\obj\Debug\net8.0\Relevantz.EEPZ.Common.pdb
+C:\Users\name\Downloads\Proj\Relevantz.EEPZ.PerformanceManagementApi 1\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.Common\obj\Debug\net8.0\Relevantz.EEPZ.Common.genruntimeconfig.cache
+C:\Users\name\Downloads\Proj\Relevantz.EEPZ.PerformanceManagementApi 1\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.Common\obj\Debug\net8.0\ref\Relevantz.EEPZ.Common.dll
