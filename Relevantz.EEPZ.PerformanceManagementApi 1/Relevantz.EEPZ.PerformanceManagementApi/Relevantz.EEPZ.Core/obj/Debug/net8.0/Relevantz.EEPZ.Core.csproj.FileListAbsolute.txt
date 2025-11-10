@@ -55,3 +55,4 @@ C:\Users\name\Downloads\Proj\Relevantz.EEPZ.PerformanceManagementApi 1\Relevantz
 C:\Users\name\Downloads\Proj\Relevantz.EEPZ.PerformanceManagementApi 1\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.Core\obj\Debug\net8.0\Relevantz.EEPZ.Core.pdb
 C:\Users\name\Downloads\Proj\Relevantz.EEPZ.PerformanceManagementApi 1\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.Core\obj\Debug\net8.0\Relevantz.EEPZ.Core.genruntimeconfig.cache
 C:\Users\name\Downloads\Proj\Relevantz.EEPZ.PerformanceManagementApi 1\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.Core\obj\Debug\net8.0\ref\Relevantz.EEPZ.Core.dll
+C:\Users\name\Downloads\Proj\Relevantz.EEPZ.PerformanceManagementApi 1\Relevantz.EEPZ.PerformanceManagementApi\Relevantz.EEPZ.Core\obj\Debug\net8.0\Relevantz.EEPZ.Core.sourcelink.json
